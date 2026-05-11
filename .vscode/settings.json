@@ -1,0 +1,6 @@
+{
+  "terminal.integrated.env.windows": {
+    "PATH": "C:\\Users\\Lenovo\\Downloads\\flutter_windows_3.41.9-stable\\flutter\\bin;${env:PATH}"
+  },
+  "dart.flutterSdkPath": "C:\\Users\\Lenovo\\Downloads\\flutter_windows_3.41.9-stable\\flutter"
+}
